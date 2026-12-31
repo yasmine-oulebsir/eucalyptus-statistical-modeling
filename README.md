@@ -34,8 +34,8 @@ $$Y = \beta_1 + \beta_2 x + \beta_3 \sqrt{x} + \varepsilon$$
 
 ## Repository Contents
 
-- `projet2.ipynb`: regression code and plots (Python)
-- `Projet_L3_regression_eucalyptus.pdf`: project report (in French, revised version)
+- `eucalyptus_regression.ipynb`: regression code and plots (Python)
+- `eucalyptus_report.pdf`: project report (in French)
 
 ## Technologies
 
